@@ -1,1 +1,28 @@
 @import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Aptos', 'Segoe UI Variable', 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  html {
+    background: #fafafa;
+  }
+
+  body {
+    min-width: 320px;
+    margin: 0;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  input {
+    font: inherit;
+  }
+
+  ::selection {
+    background: #e4e4e7;
+    color: #18181b;
+  }
+}
